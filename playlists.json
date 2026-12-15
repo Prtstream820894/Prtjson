@@ -1,7 +1,31 @@
 [
     {
-        "group_title": "✨ Anime movies ✨",
-        "playlist_url": "https://raw.githubusercontent.com/Prtstream820894/Prtjson/main/playlists/Anime_movies.m3u"
+        "group_title": "✨ Action movies✨",
+        "playlist_url": "https://raw.githubusercontent.com/Prtstream820894/Prtjson/main/playlists/Action_movies.m3u"
+    },
+    {
+        "group_title": "✨ Bollywood movies ✨",
+        "playlist_url": "https://raw.githubusercontent.com/Prtstream820894/Prtjson/main/playlists/Bollywood_movies.m3u"
+    },
+    {
+        "group_title": "✨ Hollywood movies ✨",
+        "playlist_url": "https://raw.githubusercontent.com/Prtstream820894/Prtjson/main/playlists/Hollywood_movies.m3u"
+    },
+    {
+        "group_title": "✨ Hot series ✨",
+        "playlist_url": "https://raw.githubusercontent.com/Prtstream820894/Prtjson/main/playlists/Hot_series.m3u"
+    },
+    {
+        "group_title": "✨New Movies",
+        "playlist_url": "https://raw.githubusercontent.com/Prtstream820894/Prtjson/main/playlists/New_Movies.m3u"
+    },
+    {
+        "group_title": "✨ South Special ✨",
+        "playlist_url": "https://raw.githubusercontent.com/Prtstream820894/Prtjson/main/playlists/South_Special.m3u"
+    },
+    {
+        "group_title": "✨ Web Series ✨",
+        "playlist_url": "https://raw.githubusercontent.com/Prtstream820894/Prtjson/main/playlists/Web_Series.m3u"
     },
     {
         "group_title": "highlights",
