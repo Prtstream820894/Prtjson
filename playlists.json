@@ -16,8 +16,16 @@
         "playlist_url": "https://raw.githubusercontent.com/Prtstream820894/Prtjson/main/playlists/Bollywood_movies.m3u"
     },
     {
+        "group_title": "✨ Comedy movies ✨",
+        "playlist_url": "https://raw.githubusercontent.com/Prtstream820894/Prtjson/main/playlists/Comedy_movies.m3u"
+    },
+    {
         "group_title": "✨ Crime movies ✨",
         "playlist_url": "https://raw.githubusercontent.com/Prtstream820894/Prtjson/main/playlists/Crime_movies.m3u"
+    },
+    {
+        "group_title": "✨ Drama movies ✨",
+        "playlist_url": "https://raw.githubusercontent.com/Prtstream820894/Prtjson/main/playlists/Drama_movies.m3u"
     },
     {
         "group_title": "✨ Family movies ✨",
@@ -50,6 +58,10 @@
     {
         "group_title": "✨New Movies",
         "playlist_url": "https://raw.githubusercontent.com/Prtstream820894/Prtjson/main/playlists/New_Movies.m3u"
+    },
+    {
+        "group_title": "✨ Romantic movies ✨",
+        "playlist_url": "https://raw.githubusercontent.com/Prtstream820894/Prtjson/main/playlists/Romantic_movies.m3u"
     },
     {
         "group_title": "✨ Science fiction movies ✨",
